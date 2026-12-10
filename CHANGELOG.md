@@ -6,6 +6,10 @@
   various kernels.  Existing caches are rebuilt once.
 - show `uname -mrsv` output
 
+## v1.2
+
+- cache configured cache directory rather than `node_modules`
+
 ## v1.1
 
 - Version 1.1
