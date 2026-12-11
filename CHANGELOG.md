@@ -1,6 +1,7 @@
 ## v1.4
 
 - group install output in the log
+- use only the major version of node for cache key
 
 ## v1.3
 
