@@ -1,3 +1,7 @@
+## v1.4
+
+- group install output in the log
+
 ## v1.3
 
 - uses actions/cache@v6 (Node.js 24 runtime)
