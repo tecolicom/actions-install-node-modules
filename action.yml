@@ -72,13 +72,12 @@ runs:
             then
                 echo "skip $dir"
             else
-                echo "::group::configure $dir"
+                echo "configure $dir"
                 case $lock in
                     package-lock.json)
                         (cd $dir && npm install) ;;
                     yarn.lock)
                         (cd $dir && yarn --check-files --frozen-lockfile --non-interactive) ;;
                 esac
-                echo "::endgroup::"
             fi
         done
